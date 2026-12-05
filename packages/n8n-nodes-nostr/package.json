@@ -34,10 +34,10 @@
   },
   "dependencies": {
     "nostr-tools": "^2.23.5",
-    "ws": "^8.21.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
-    "@types/ws": "^8.5.12"
+    "@types/ws": "^8.18.2"
   },
   "peerDependencies": {
     "n8n-workflow": "*"
